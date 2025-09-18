@@ -1,0 +1,129 @@
+/* ✅ Background with Farm Image */
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI4OC4b1fzVXZMQ5iWSjoOgewgH513lqhbmg&s") 
+              no-repeat center center fixed;
+  background-size: cover;
+  color: #fff;
+  text-align: center;
+}
+
+/* Overlay to darken background */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: -1;
+}
+
+/* Glassmorphism Effect */
+.glass {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 15px;
+  margin: 20px auto;
+  width: 85%;
+  color: #fff;
+}
+
+/* Dark Mode */
+body.dark {
+  background: #1b1b1b;
+  color: #ddd;
+}
+
+.theme-btn {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  z-index: 1000;
+}
+
+/* Crop Cards */
+.crop-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.crop-card {
+  background: rgba(255, 255, 255, 0.3);
+  color: #000;
+  padding: 12px;
+  border-radius: 12px;
+  width: 130px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  transition: transform 0.3s, background 0.3s;
+  cursor: pointer;
+}
+
+.crop-card img {
+  width: 70px;
+  height: 70px;
+}
+
+.crop-card:hover {
+  transform: scale(1.1);
+  background: rgba(255, 255, 255, 0.6);
+}
+
+/* Query Section */
+.query textarea {
+  width: 90%;
+  height: 80px;
+  margin: 10px;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 16px;
+  border: none;
+  outline: none;
+  resize: none;
+}
+
+.actions {
+  margin: 10px;
+}
+.actions button, .actions select {
+  padding: 10px 20px;
+  margin: 5px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Chat */
+#chat-box {
+  max-height: 200px;
+  overflow-y: auto;
+  font-size: 14px;
+  text-align: left;
+}
+
+/* Features */
+.features ul {
+  list-style: none;
+  padding: 0;
+}
+.features li {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+/* Footer */
+footer {
+  padding: 15px;
+  margin-top: 20px;
+  font-size: 14px;
+}

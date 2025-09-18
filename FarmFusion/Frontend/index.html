@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🌱 Farmer Query Support</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Dark/Light Mode Toggle -->
+  <button id="theme-toggle" class="theme-btn">🌙 Dark Mode</button>
+
+  <!-- Header -->
+  <header class="glass">
+    <h1>🌱 Farmer Query Support System</h1>
+    <p>Ask me about crops, soil, irrigation, or pests.</p>
+  </header>
+
+  <!-- Crop Selection with Attractive Cards -->
+  <section class="crops glass">
+    <h2>Select Your Crop</h2>
+    <div class="crop-list">
+      <div class="crop-card" onclick="selectCrop('Wheat')">
+        <img src="../assets/crops/wheat.png" alt="Wheat">
+        <p>🌾 Wheat</p>
+      </div>
+      <div class="crop-card" onclick="selectCrop('Rice')">
+        <img src="../assets/crops/rice.png" alt="Rice">
+        <p>🍚 Rice</p>
+      </div>
+      <div class="crop-card" onclick="selectCrop('Maize')">
+        <img src="../assets/crops/maize.png" alt="Maize">
+        <p>🌽 Maize</p>
+      </div>
+      <div class="crop-card" onclick="selectCrop('Cotton')">
+        <img src="../assets/crops/cotton.png" alt="Cotton">
+        <p>🧵 Cotton</p>
+      </div>
+    </div>
+    <p id="selected-crop">Selected Crop: 🌾 None</p>
+  </section>
+
+  <!-- Query Section -->
+  <section class="query glass">
+    <textarea id="query-input" placeholder="Type your farming question here..."></textarea>
+    
+    <div class="actions">
+      <button onclick="submitQuery()">🚜 Ask</button>
+      <button onclick="startVoiceInput()">🎙 Voice</button>
+      <select id="language">
+        <option value="en">🌍 English</option>
+        <option value="hi">🇮🇳 Hindi</option>
+        <option value="mr">🌿 Marathi</option>
+        <option value="ta">🌾 Tamil</option>
+        <option value="te">🌱 Telugu</option>
+      </select>
+    </div>
+  </section>
+
+  <!-- Chat History -->
+  <section class="chat glass">
+    <h2>💬 Chat History</h2>
+    <div id="chat-box"></div>
+  </section>
+
+  <!-- Features -->
+  <section class="features glass">
+    <h2>🌟 More Features</h2>
+    <ul>
+      <li>☀ Real-time Weather Updates</li>
+      <li>🐛 Pest & Disease Detection (Upload Image)</li>
+      <li>🌱 Fertilizer & Soil Recommendations</li>
+      <li>📜 Save Previous Advice</li>
+      <li>👥 Community Forum for Farmers</li>
+    </ul>
+  </section>
+
+  <!-- Footer -->
+  <footer class="glass">
+    <p>© 2025 Farmer Support AI | Designed with ❤️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
